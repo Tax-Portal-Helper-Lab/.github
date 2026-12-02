@@ -1,6 +1,4 @@
-
-
-<!--# Tax-Portal-Helper-Lab 🧾
+# Tax-Portal-Helper-Lab 🧾
 
 **Know every document is in place before the deadline gets close.**
 
